@@ -1,0 +1,12 @@
+[13-Feb-2026 03:48:52 Europe/Berlin] Update user request from admin ID: 2 - Data: {"name":"System Administrator","email":"admin@school.edu","role":"admin","status":"active","student_id":"","course":"","year_level":"","department":"","office_location":"","office_hours":"","password":"admin123","user_id":"1"}
+[13-Feb-2026 03:48:52 Europe/Berlin] Updating password for user ID: 1
+[13-Feb-2026 03:48:52 Europe/Berlin] Update SQL: UPDATE users SET name = ?, email = ?, role = ?, status = ?, student_id = ?, course = ?, year_level = ?, department = ?, office_location = ?, office_hours = ?, password = ? WHERE id = ? with types: sssssssssssi
+[13-Feb-2026 03:48:52 Europe/Berlin] Successfully updated user ID: 1
+[13-Feb-2026 03:50:01 Europe/Berlin] Update user request from admin ID: 1 - Data: {"name":"Teacher","email":"teacher@gmail.com","role":"teacher","status":"active","student_id":"","course":"","year_level":"","department":"Computer Science","office_location":"","office_hours":"","user_id":"2"}
+[13-Feb-2026 03:50:01 Europe/Berlin] Update SQL: UPDATE users SET name = ?, email = ?, role = ?, status = ?, student_id = ?, course = ?, year_level = ?, department = ?, office_location = ?, office_hours = ? WHERE id = ? with types: ssssssssssi
+[13-Feb-2026 03:50:01 Europe/Berlin] Successfully updated user ID: 2
+[13-Feb-2026 04:04:25 Europe/Berlin] Update user request from admin ID: 1 - Data: {"name":"Teacher","email":"teacher@gmail.com","role":"teacher","status":"inactive","student_id":"","course":"","year_level":"","department":"","office_location":"","office_hours":"","user_id":"2"}
+[13-Feb-2026 04:04:25 Europe/Berlin] Update SQL: UPDATE users SET name = ?, email = ?, role = ?, status = ?, student_id = ?, course = ?, year_level = ?, department = ?, office_location = ?, office_hours = ? WHERE id = ? with types: ssssssssssi
+[13-Feb-2026 04:04:25 Europe/Berlin] Successfully updated user ID: 2
+[13-Feb-2026 04:11:58 Europe/Berlin] Add user request from admin ID: 1 - Data: {"name":"Registrar","email":"registrar@gmail.com","role":"registrar","status":"active","student_id":"","course":"","year_level":"","department":"","office_location":"","office_hours":"","password":"registrar"}
+[13-Feb-2026 04:11:59 Europe/Berlin] Successfully created user ID: 56, Name: Registrar, Role: registrar
